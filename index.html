@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>ZenFlow Center</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f5f7f6;
+}
+
+header{
+background: #22c55e;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+margin:0;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-size:16px;
+cursor:pointer;
+}
+
+nav a:hover{
+color:#22c55e;
+}
+
+section{
+display:none;
+padding:50px;
+text-align:center;
+}
+
+.active{
+display:block;
+color: #22c55e;
+}
+
+.hero{
+background:url("https://wallpapercave.com/wp/wp3157190.jpg");
+background-size:cover;
+color: whitesmoke;
+padding:200px;
+}
+
+.hero h2{
+font-size:40px;
+}
+
+button{
+background:#22c55e;
+border:none;
+padding:12px 25px;
+color:white;
+font-size:20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#16a34a;
+}
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:250px;
+border-radius:100px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.gallery img{
+width:250px;
+margin:10px;
+border-radius:10px;
+}
+
+input, textarea{
+padding:10px;
+width:250px;
+margin:30px;
+}
+
+footer{
+background: #22c55e;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+
+</style>
+
+<script>
+
+function showPage(id){
+
+var pages=document.querySelectorAll("section");
+
+pages.forEach(function(p){
+p.classList.remove("active");
+});
+
+document.getElementById(id).classList.add("active");
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>ZenFlow</h1>
+
+<nav>
+
+<a onclick="showPage('home')">Home</a>
+<a onclick="showPage('classes')">Yoga Classes</a>
+<a onclick="showPage('services')">Services</a>
+<a onclick="showPage('about')">About Us</a>
+<a onclick="showPage('contact')">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HOME PAGE -->
+
+<section id="home" class="active hero">
+
+<h2>Find Your Inner Balance</h2>
+
+<h3>Yoga and wellness programs for a healthier life.</h3>
+
+<button onclick="showPage('classes')">Explore Classes</button>
+
+</section>
+
+<!-- CLASSES PAGE -->
+
+<section id="classes">
+
+<h2>Find Your Flow</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Hatha Yoga</h3>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Early_Bindu_Model_of_Hatha_Yoga.svg/960px-Early_Bindu_Model_of_Hatha_Yoga.svg.png" height="200px"/>
+<p>Gentle yoga focusing on breathing and posture.</p>
+</div>
+
+<div class="card">
+<h3>Power Yoga</h3>
+<img src="https://www.fix.com/assets/content/15559/popular-power-yoga-poses.png" height="200px"/>
+<p>Strength building yoga sessions.</p>
+<p>Decreases symptoms of depression.</p>
+</div>
+
+<div class="card">
+<h3>Meditation</h3>
+<img src="https://tse4.mm.bing.net/th/id/OIP.1oQjAho3e99x_wIYYI3jIQHaEw?pid=Api&P=0&h=180" height="150px"/>
+<p>Relax your mind and reduce stress.</p>
+</div>
+
+</div>
+
+<br>
+
+<button onclick="showPage('services')">View Wellness Services</button>
+
+</section>
+
+<!-- SERVICES PAGE -->
+
+<section id="services">
+
+<h2>Wellness Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Massage Therapy</h3>
+<img src="https://florida-academy.edu/wp-content/uploads/2019/11/Types-of-massage-therapy-floridaacademy.jpg"  height="200px"/>
+<p>Relaxing massage treatments for body wellness.</p>
+<p>Performed by a licensed massage therapist, massage therapy involves using different pressures, movements and techniques to manipulate muscles and other soft tissues in the body. With a goal of slowing down your nervous system, massage therapy can be used to release stress and tension, provide relief from symptoms, heal injuries and support wellness.</p>
+</div>
+
+<div class="card">
+<h3>Acupuncture</h3>
+<img src="https://tse3.mm.bing.net/th/id/OIP.ysRtXrnqG07EYmFbEBwi_gHaKM?pid=Api&P=0&h=180"  height="200px"/>
+<p>Traditional healing therapy for balance.</p>
+<p>acupuncture, ancient Chinese medical technique for relieving pain, curing disease, and improving general health. It was devised before 2500 bce in China and by the late 20th century was used in many other areas of the world. Acupuncture consists of the insertion of one or several small metal needles into the skin and underlying tissues at precise points on the body.
+
+Acupuncture grew out of ancient Chinese philosophy dualistic cosmic theory of the yin and the yang. The yin, the female principle, is passive and dark and is represented by the earth; the yang, the male principle, is active and light and is represented by the heavens.</p>
+</div>
+
+<div class="card">
+<h3>Nutrition Coaching</h3>
+<img src="https://tse1.mm.bing.net/th/id/OIP.J9RVJfcqZYFC20i32HnLfgHaE8?pid=Api&P=0&h=180" height="175px"/>
+<p>Healthy diet planning for better living.</p>
+<p>Nutrition coaching is a personalized, goal-oriented approach to improving your health and well-being through better eating habits. It’s not about restrictive diets or quick fixes—it’s about learning how to fuel your body in a way that aligns with your goals, supports your lifestyle, and enhances your overall quality of life.
+
+Whether you’re trying to lose weight, build strength, improve athletic performance, or feel more energized, nutrition coaching provides the guidance, education, and support you need to succeed.</p>
+</div>
+
+</div>
+
+<button onclick="showPage('about')">About Our Philosophy</button>
+
+</section>
+
+<!-- ABOUT PAGE -->
+
+<section id="about">
+
+<h2>Our Philosophy</h2>
+
+<p>
+
+At ZenFlow Wellness Center, we believe that true wellness comes from the balance of mind, body, and spirit. Our philosophy is based on the idea that a healthy life is achieved when physical fitness, mental peace, and emotional well-being work together in harmony.
+
+Yoga is not just a form of exercise; it is a lifestyle that promotes inner peace and mindfulness. Through yoga practices such as breathing exercises, meditation, and physical postures, individuals can reduce stress, improve flexibility, and strengthen their overall health.
+
+We focus on holistic wellness, meaning we care about the whole person rather than just treating physical problems. Our programs combine yoga, meditation, massage therapy, and wellness guidance to help people feel relaxed, energized, and balanced.
+
+At ZenFlow, our goal is to create a supportive and peaceful environment where everyone can begin or continue their wellness journey. Whether you are a beginner or experienced practitioner, our classes and services are designed to help you reconnect with yourself and live a healthier life.
+
+Our philosophy encourages people to slow down, breathe deeply, and embrace a mindful way of living, leading to long-term physical health and emotional happiness.
+
+</p>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b">
+
+<img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3">
+
+<img src="https://tse2.mm.bing.net/th/id/OIP.S0D9o9KUtevAlj-COqaljAHaEW?pid=Api&P=0&h=180">
+
+<img src="https://static.vecteezy.com/system/resources/previews/025/660/350/non_2x/stretching-yoga-poses-young-woman-practicing-yoga-pose-woman-workout-fitness-aerobic-and-exercises-vector.jpg"/>
+</div>
+
+<button onclick="showPage('contact')">Get in Touch</button>
+
+</section>
+
+<!-- CONTACT PAGE -->
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name"><br>
+
+<input type="email" placeholder="Your Email"><br>
+
+<textarea placeholder="Message"></textarea><br>
+
+<button>Send Message</button>
+
+</form>
+
+<p>📍 Guntur Wellness Street</p>
+
+<p>📞 +91 9876543210</p>
+
+</section>
+
+<footer>
+
+<p>ZenFlow Center</p>
+
+</footer>
+
+</body>
+</html>
